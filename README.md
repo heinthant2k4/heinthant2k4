@@ -30,11 +30,6 @@ Teaching a simulated humanoid to dance.
 
 <p align="center"><img src="https://raw.githubusercontent.com/heinthant2k4/heinthant2k4/metrics/metrics.svg" alt="Isometric contribution calendar"></p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heinthant2k4/heinthant2k4/snake/snake-dark.svg">
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/heinthant2k4/heinthant2k4/snake/snake.svg">
-</picture>
-
 <details>
 <summary><code>do not open</code></summary>
 <br>
