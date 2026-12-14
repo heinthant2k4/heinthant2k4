@@ -1,44 +1,28 @@
-<!-- UNIT-00 // you read the source. Rei would not have said anything either. -->
-<p align="center"><img src="assets/header.svg" width="100%" alt="Hein Thant, robotics engineering student"></p>
+<!-- you read the source. Rei would not have said anything either. -->
+<p align="center"><img src="assets/header.svg" width="100%" alt="Hein Thant, robotics student"></p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Arch-1f3a5f?style=flat-square&logo=archlinux&logoColor=edf2f7" alt="Arch">
-  <img src="https://img.shields.io/badge/Python-1f3a5f?style=flat-square&logo=python&logoColor=edf2f7" alt="Python">
-  <img src="https://img.shields.io/badge/C%2B%2B-1f3a5f?style=flat-square&logo=cplusplus&logoColor=edf2f7" alt="C++">
-  <img src="https://img.shields.io/badge/TypeScript-1f3a5f?style=flat-square&logo=typescript&logoColor=edf2f7" alt="TypeScript">
-  <img src="https://img.shields.io/badge/ROS_2-1f3a5f?style=flat-square&logo=ros&logoColor=edf2f7" alt="ROS 2">
-  <img src="https://img.shields.io/badge/OpenCV-1f3a5f?style=flat-square&logo=opencv&logoColor=edf2f7" alt="OpenCV">
-</p>
+<p align="center">I like turning ideas into motion.<br>Games and UK garage in between.</p>
 
-```console
-$ fastfetch
-os        Arch Linux
-wm        niri
-into      robots, image processing, pathfinding
-games     yes
-audio     UK garage
-pattern   blue
+<br>
 
-$ cat now.txt
-Teaching a simulated humanoid to dance.
-```
+<p align="center"><sub>N O W</sub><br>teaching a simulated humanoid to dance</p>
 
-### `~/things`
+<p align="center"><sub>T H I N G S</sub><br>
+<a href="https://github.com/heinthant2k4/mmSub">mmSub</a>, Burmese subtitles for streaming sites<br>
+neoBuds, earbud control for my desktop <sub>(not public yet)</sub></p>
 
-- [**mmSub**](https://github.com/heinthant2k4/mmSub): Burmese subtitles for streaming sites
-- **neoBuds**: earbud control for my Linux desktop *(not public yet)*
+<p align="center"><sub>T O O L S</sub><br><code>python</code> <code>c++</code> <code>typescript</code> <code>ros 2</code> <code>opencv</code></p>
+
+<br>
 
 <p align="center"><img src="https://raw.githubusercontent.com/heinthant2k4/heinthant2k4/metrics/metrics.svg" alt="Isometric contribution calendar"></p>
 
 <details>
-<summary><code>do not open</code></summary>
+<summary><code>pattern: blue</code></summary>
 <br>
 
 > Get in the robot.
 
 </details>
 
-<p align="center">
-  <a href="https://instagram.com/heinthant2k4"><img src="https://img.shields.io/badge/instagram-1f3a5f?style=flat-square&logo=instagram&logoColor=edf2f7" alt="instagram"></a>
-  <a href="mailto:heinthant04@gmail.com"><img src="https://img.shields.io/badge/email-e8a33d?style=flat-square&logo=gmail&logoColor=edf2f7" alt="email"></a>
-</p>
+<p align="center"><a href="https://instagram.com/heinthant2k4">instagram</a> &nbsp;·&nbsp; <a href="mailto:heinthant04@gmail.com">email</a></p>
