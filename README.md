@@ -20,10 +20,7 @@ Teaching a simulated humanoid to dance.
 - [**mmSub**](https://github.com/heinthant2k4/mmSub): Burmese subtitles for streaming sites
 - **neoBuds**: earbud control for my Linux desktop *(not public yet)*
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heinthant2k4/heinthant2k4/output/pacman-contribution-graph-dark.svg">
-  <img alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/heinthant2k4/heinthant2k4/output/pacman-contribution-graph.svg">
-</picture>
+<p align="center"><img src="https://raw.githubusercontent.com/heinthant2k4/heinthant2k4/metrics/metrics.svg" alt="Isometric contribution calendar"></p>
 
 <details>
 <summary><code>do not open</code></summary>
