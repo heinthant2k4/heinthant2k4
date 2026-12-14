@@ -13,11 +13,11 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # latest as of 2026-12-15
+      - uses: docker://ghcr.io/lowlighter/metrics@sha256:257392f90340f916cb8b815026f259399f6b246d3eb7de38b58bfe7a07bd5b65 # v3.34, locked by digest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ github.token }}
           user: ${{ github.repository_owner }}
-          use_prebuilt_image: no # build from the pinned commit, not a mutable image tag
           filename: metrics.svg
           committer_branch: metrics
           base: ""
